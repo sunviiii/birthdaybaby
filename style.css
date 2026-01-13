@@ -1,0 +1,137 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Body */
+body {
+  background: black;
+  color: white;
+  overflow: hidden;
+}
+
+/* Page handling */
+.page {
+  display: none;
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+}
+
+.page.active {
+  display: block;
+}
+
+/* Background video */
+.bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  filter: brightness(0.45);
+}
+
+/* Lock screen */
+.center-box {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  text-align: center;
+  padding: 20px;
+}
+
+.center-box h2 {
+  font-weight: 500;
+}
+
+.center-box input {
+  padding: 12px 15px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  width: 220px;
+  text-align: center;
+}
+
+.center-box button {
+  padding: 10px 25px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  background: white;
+  color: black;
+  font-weight: bold;
+}
+
+.center-box .message {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* Birthday page container */
+.birthday-container {
+  height: 100vh;
+  width: 100%;
+  padding: 40px 20px;
+  overflow-y: auto; /* 🔥 THIS FIXES YOUR ISSUE */
+}
+
+/* Scrollbar (optional cute touch) */
+.birthday-container::-webkit-scrollbar {
+  width: 6px;
+}
+.birthday-container::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.4);
+  border-radius: 10px;
+}
+
+/* Title */
+.birthday-container h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+/* Letter box */
+.letter {
+  max-width: 700px;
+  margin: 0 auto 50px;
+  background: rgba(0, 0, 0, 0.55);
+  padding: 25px 25px 35px;
+  border-radius: 18px;
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+/* Letter text */
+.letter p {
+  margin-bottom: 18px;
+  opacity: 0.95;
+}
+
+/* Signature */
+.letter p:last-child {
+  margin-top: 30px;
+}
+
+/* Mobile tweaks */
+@media (max-width: 600px) {
+  .letter {
+    font-size: 0.95rem;
+    padding: 20px;
+  }
+
+  .birthday-container h1 {
+    font-size: 1.6rem;
+  }
+}
